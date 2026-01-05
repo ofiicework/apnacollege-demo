@@ -1,3 +1,4 @@
 # apnacollege-demo
 this is my first git repository.
-Author-Eisha shaikh.
+<br>
+Author - Eisha shaikh.
